@@ -1,12 +1,12 @@
 {
   "nodePtyVersion": "1.1.0",
   "nodeCurrentLts": {
-    "version": "v26.13.1",
+    "version": "v26.14.0",
     "abi": "139"
   },
   "nodePriorLts": {
-    "version": "v24.22.3",
+    "version": "v24.23.0",
     "abi": "137"
   },
-  "lastBuiltAt": "2026-11-23T20:57:54Z"
+  "lastBuiltAt": "2026-12-07T22:35:01Z"
 }
